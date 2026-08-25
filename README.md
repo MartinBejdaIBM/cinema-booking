@@ -66,8 +66,7 @@ sf apex run test --class-names BookingTriggerHandlerTest --target-org moja-org -
 1. Click the App Launcher (9 dots) → search **Cinema Booking Dashboard MB** → click to open
 
 ### Navigating objects
-2. Use the Search bar at the top to find **Movies**, **Screenings**, or **Bookings**
-3. Alternatively navigate directly via URL:
+2. Navigate to objects directly via URL:
    - `/lightning/o/Movie__c/list`
    - `/lightning/o/Screening__c/list`
    - `/lightning/o/Booking__c/list`
